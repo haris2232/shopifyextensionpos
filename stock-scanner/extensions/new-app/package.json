@@ -1,0 +1,9 @@
+{
+  "name": "new-app",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@shopify/ui-extensions": "2025.10.x",
+    "preact": "^10.10.x"
+  }
+}
